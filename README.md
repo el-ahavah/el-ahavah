@@ -17,4 +17,3 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![el-ahavah's GitHub stats](https://gitshine.com/card/el-ahavah)](https://gitshine.com/stats/el-ahavah)
