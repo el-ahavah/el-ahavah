@@ -96,6 +96,14 @@ I value consistency, curiosity, clear documentation, and steady progress. Every 
 
 ---
 
+## 🤝 Let's Connect
+
+- 💼 LinkedIn: [Ihunanya Joyce Ejekwolu](https://www.linkedin.com/in/ihunanya-joyce-ejekwolu/)
+
+I'm open to connecting with fellow developers, AI enthusiasts, and people building meaningful technology.
+
+---
+
 ## 📊 My 2026 GitHub Wrapped
 
 [![el-ahavah's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=el-ahavah&year=2026)](https://gitshine.com/wrapped/el-ahavah)
