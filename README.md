@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![el-ahavah's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=el-ahavah&year=2026)](https://gitshine.com/wrapped/el-ahavah)
+
 <!--
 **el-ahavah/el-ahavah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
