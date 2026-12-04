@@ -13,27 +13,44 @@ My learning focuses on Python, mathematics for AI, machine learning fundamentals
 - 🤖 Working toward a career in **AI Engineering**, with an interest in machine learning and practical AI applications.
 - 🐍 Strengthening my Python skills through structured study and hands-on implementation.
 - 📐 Building the mathematical foundations for AI, including linear algebra.
-- ⚙️ Developing backend and software engineering skills, including application logic, APIs, data handling, and testing.
+- ⚙️ Developing backend and software engineering skills, including application logic, data handling, and testing.
 - 🧪 Learning by building, debugging, testing, documenting, and improving projects.
 - 🌱 Interested in creating reliable technology that solves meaningful real-world problems.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technical Skills & Tools
 
-**Languages**
+### Programming
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,js" alt="Python, HTML, CSS and JavaScript" />
-</p>
+- **Python** — primary programming language for learning and project development.
+- **JavaScript, HTML, CSS** — used in web development.
 
-**Frameworks, platforms & tools**
+### AI & Mathematics
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flask,git,github,vscode,linux,supabase,postgres" alt="Flask, Git, GitHub, VS Code, Linux, Supabase and PostgreSQL" />
-</p>
+- **Linear Algebra** — studying vectors, matrices, dot products, cosine similarity, and related foundations.
+- **Machine Learning** — currently learning the core concepts and mathematical foundations.
 
-**Currently strengthening:** Python, data structures, linear algebra, machine learning fundamentals, backend development, testing, and building reliable applications.
+### Backend & Data
+
+- **Flask** — Python web framework.
+- **PostgreSQL & Supabase** — database and backend platform experience through projects.
+- **JSON** — working with structured data.
+- **Testing** — Python's `unittest` framework.
+
+### Developer Tools
+
+- **Git & GitHub** — version control and project collaboration.
+- **Linux** — command-line development environment.
+- **VS Code** — code editor.
+
+### Currently Learning
+
+Python problem-solving and data structures, deeper linear algebra, machine learning fundamentals, and building reliable backend applications.
+
+### Areas I Plan to Explore
+
+NumPy, pandas, scikit-learn, API development, and deployment of AI-powered applications as I progress through my learning journey.
 
 ---
 
