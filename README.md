@@ -79,21 +79,6 @@ AdaptTrail helps farmers, community groups, schools, and local organisations exp
 
 [View repository](https://github.com/el-ahavah/adapttrail)
 
-### 🔥 [The AI Forge](https://github.com/el-ahavah/The-AI-Forge)
-**A hands-on repository documenting my AI engineering foundations.**
-
-The AI Forge records my structured learning through lesson notes, Python implementations, practical exercises, quizzes, and tests. It demonstrates my approach to understanding concepts before applying them in code.
-
-**Learning and implementation focus:**
-- Python programming for AI engineering.
-- Linear algebra, including vectors, matrices, dot products, cosine similarity, and vector operations.
-- Data handling, reproducibility, debugging, profiling, and development tooling.
-- Practical implementation, testing, and clear technical documentation.
-
-**Technologies and concepts:** Python · Linear Algebra · Git · Linux · Jupyter · unittest
-
-[View repository](https://github.com/el-ahavah/The-AI-Forge)
-
 ### 🎓 [CampusFlow](https://github.com/el-ahavah/campusflow)
 **A collaborative Python command-line application for managing school IT support tickets.**
 
@@ -109,6 +94,20 @@ CampusFlow allows users to create and track IT support requests, assign tickets,
 
 [View repository](https://github.com/el-ahavah/campusflow)
 
+### 🔥 [The AI Forge](https://github.com/el-ahavah/The-AI-Forge)
+**A hands-on repository documenting my AI engineering foundations.**
+
+The AI Forge records my structured learning through lesson notes, Python implementations, practical exercises, quizzes, and tests. It demonstrates my approach to understanding concepts before applying them in code.
+
+**Learning and implementation focus:**
+- Python programming for AI engineering.
+- Linear algebra, including vectors, matrices, dot products, cosine similarity, and vector operations.
+- Data handling, reproducibility, debugging, profiling, and development tooling.
+- Practical implementation, testing, and clear technical documentation.
+
+**Technologies and concepts:** Python · Linear Algebra · Git · Linux · Jupyter · unittest
+
+[View repository](https://github.com/el-ahavah/The-AI-Forge)
 ---
 
 ## 🧭 Backend Development & AI Engineering Roadmap
