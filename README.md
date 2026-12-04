@@ -1,9 +1,9 @@
 # Hi, I'm Ihunanya Joyce 👋
 
 <p align="center">
-  <strong>Aspiring AI Engineer | Backend Developer | Python</strong>
+  <strong>Aspiring Backend Developer | AI Engineering Learner | Python</strong>
   <br />
-  Building reliable software and learning to bring practical AI capabilities into real-world applications.
+  Building reliable backend software and developing the foundations to integrate practical AI capabilities into real-world applications.
   <br /><br />
   <a href="https://www.linkedin.com/in/ihunanya-joyce-ejekwolu/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
@@ -13,18 +13,18 @@
   </a>
 </p>
 
-I'm an aspiring AI Engineer and Backend Developer building the foundations to design, develop, and deploy useful software and AI-powered applications.
+I'm an aspiring Backend Developer focused on building reliable server-side applications, working with data, and developing practical software. Alongside this primary focus, I'm building my AI engineering foundations and learning how intelligent capabilities can be integrated into useful products.
 
-My learning focuses on Python, mathematics for AI, machine learning fundamentals, and backend engineering. I enjoy understanding how systems work, turning concepts into working code, testing what I build, and documenting the process. My goal is to grow into an engineer who can develop reliable backend systems and integrate intelligent AI capabilities into practical products.
+My learning focuses first on backend engineering: Python, API development, databases, application logic, testing, and deployment. I am also studying mathematics for AI and machine learning fundamentals. I enjoy understanding how systems work, turning concepts into working code, testing what I build, and documenting the process. My goal is to build reliable backend systems and, over time, integrate intelligent AI capabilities into practical products.
 
 ---
 
 ## 👩🏽‍💻 About Me
 
-- 🤖 Working toward a career in **AI Engineering**, with an interest in machine learning and practical AI applications.
+- ⚙️ Working toward a career in **Backend Development**, focusing on application logic, APIs, databases, testing, and reliable software.
 - 🐍 Strengthening my Python skills through structured study and hands-on implementation.
-- 📐 Building the mathematical foundations for AI, including linear algebra.
-- ⚙️ Developing backend and software engineering skills, including application logic, data handling, and testing.
+- 🗄️ Building experience with backend data workflows, persistence, and server-side application development.
+- 🤖 Developing **AI Engineering** foundations through linear algebra, machine learning concepts, and practical AI applications.
 - 🧪 Learning by building, debugging, testing, documenting, and improving projects.
 - 🌱 Interested in creating reliable technology that solves meaningful real-world problems.
 
@@ -33,13 +33,13 @@ My learning focuses on Python, mathematics for AI, machine learning fundamentals
 ## 🧰 Tech Stack
 
 <p align="center">
-  <strong>Programming & Web</strong><br />
+  <strong>Backend & Data</strong><br />
   <img src="https://skillicons.dev/icons?i=python,javascript,html,css" alt="Python, JavaScript, HTML and CSS" />
 </p>
 
 <p align="center">
-  <strong>Backend & Data</strong><br />
-  <img src="https://skillicons.dev/icons?i=flask,postgres,sqlite,supabase" alt="Flask, PostgreSQL, SQLite and Supabase" />
+  <strong>Programming & Web</strong><br />
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css" alt="Python, JavaScript, HTML and CSS" />
 </p>
 
 <p align="center">
@@ -49,8 +49,8 @@ My learning focuses on Python, mathematics for AI, machine learning fundamentals
 
 ### Current focus
 
-- **AI & Mathematics:** Linear algebra and machine learning fundamentals.
-- **Backend:** Flask, PostgreSQL, data persistence, and automated testing.
+- **Backend Development:** Python, Flask, PostgreSQL, data persistence, API concepts, and automated testing.
+- **AI Engineering:** Linear algebra and machine learning fundamentals.
 - **Development:** Python problem-solving, Git, Linux, and reliable application development.
 
 ### Exploring next
@@ -111,15 +111,16 @@ CampusFlow allows users to create and track IT support requests, assign tickets,
 
 ---
 
-## 🧭 AI Engineering & Backend Roadmap
+## 🧭 Backend Development & AI Engineering Roadmap
 
-I'm following a foundation-first path, building AI knowledge alongside the backend skills needed to turn models and ideas into useful applications.
+I'm following a foundation-first path, prioritising the backend skills needed to build reliable applications while developing AI knowledge to integrate intelligent capabilities over time.
 
 ### Progress so far
 
 - **Python & development foundations:** Studied Python for AI engineering, data handling, testing, debugging, profiling, Linux, Git, and development tools through my structured curriculum.
 - **Mathematics for AI:** Working through linear algebra, including vector operations, dot products, cosine similarity, matrix transformations, linear independence, orthonormality, and matrix rank.
 - **Backend application development:** Applied Python, Flask, databases, account workflows, data persistence, and automated testing in projects such as AdaptTrail.
+- **AI foundations:** Studying linear algebra and core concepts that support future machine learning work.
 
 ### Next learning steps
 
@@ -128,7 +129,7 @@ I'm following a foundation-first path, building AI knowledge alongside the backe
 3. **Machine learning fundamentals** — study supervised and unsupervised learning, model training, validation, evaluation, and common algorithms with scikit-learn.
 4. **Deep learning** — progress to neural networks and frameworks such as PyTorch when the foundations are ready.
 5. **AI application engineering** — explore embeddings, large language models, retrieval-augmented generation (RAG), and evaluation by building practical applications.
-6. **Backend and deployment** — deepen API design, authentication, database design, testing, deployment, monitoring, and the integration of AI capabilities into backend services.
+6. **Advanced backend and deployment** — deepen API design, authentication, database design, testing, deployment, monitoring, and reliable integration of AI capabilities into backend services.
 
 I treat this roadmap as a learning plan, not a list of skills I already claim to have mastered. I'll update it as I study, implement, and verify each step.
 
