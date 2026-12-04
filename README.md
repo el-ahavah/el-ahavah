@@ -34,7 +34,7 @@ My learning focuses first on backend engineering: Python, API development, datab
 
 <p align="center">
   <strong>Backend & Data</strong><br />
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css" alt="Python, JavaScript, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=flask,postgres,sqlite,supabase" alt="Flask, PostgreSQL, SQLite and Supabase" />
 </p>
 
 <p align="center">
