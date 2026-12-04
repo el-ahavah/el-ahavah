@@ -73,7 +73,7 @@ The portfolio introduces my professional profile, highlights selected projects, 
 
 **Technologies:** HTML5 · CSS3 · JavaScript
 
-[View repository](https://github.com/el-ahavah/ahavah-portfolio)
+[Visit live website](https://ahavah-portfolio.onrender.com) · [View repository](https://github.com/el-ahavah/ahavah-portfolio)
 
 ### 🌱 [AdaptTrail](https://github.com/el-ahavah/adapttrail)
 **A climate-adaptation platform for documenting, assessing, and sharing practical adaptation experiences.**
