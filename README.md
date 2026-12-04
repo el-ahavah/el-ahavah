@@ -106,25 +106,26 @@ CampusFlow allows users to create and track IT support requests, assign tickets,
 
 ---
 
-## 📚 My AI Engineering Journey
+## 🧭 AI Engineering & Backend Roadmap
 
-I'm taking a foundation-first approach to AI engineering:
+I'm following a foundation-first path, building AI knowledge alongside the backend skills needed to turn models and ideas into useful applications.
 
-```text
-Python & Software Engineering
-            ↓
-Mathematics for AI
-            ↓
-Data Handling & Analysis
-            ↓
-Machine Learning Fundamentals
-            ↓
-Deep Learning
-            ↓
-Building and Evaluating AI Applications
-```
+### Progress so far
 
-I believe in understanding the principles behind the tools, not just learning how to use them.
+- **Python & development foundations:** Studied Python for AI engineering, data handling, testing, debugging, profiling, Linux, Git, and development tools through my structured curriculum.
+- **Mathematics for AI:** Working through linear algebra, including vector operations, dot products, cosine similarity, matrix transformations, linear independence, orthonormality, and matrix rank.
+- **Backend application development:** Applied Python, Flask, databases, account workflows, data persistence, and automated testing in projects such as AdaptTrail.
+
+### Next learning steps
+
+1. **Complete the mathematics foundations** — continue with vector projection and consolidate linear algebra; then strengthen probability and statistics.
+2. **Data analysis for machine learning** — learn and practise NumPy and pandas for numerical computing and data preparation.
+3. **Machine learning fundamentals** — study supervised and unsupervised learning, model training, validation, evaluation, and common algorithms with scikit-learn.
+4. **Deep learning** — progress to neural networks and frameworks such as PyTorch when the foundations are ready.
+5. **AI application engineering** — explore embeddings, large language models, retrieval-augmented generation (RAG), and evaluation by building practical applications.
+6. **Backend and deployment** — deepen API design, authentication, database design, testing, deployment, monitoring, and the integration of AI capabilities into backend services.
+
+I treat this roadmap as a learning plan, not a list of skills I already claim to have mastered. I'll update it as I study, implement, and verify each step.
 
 ---
 
