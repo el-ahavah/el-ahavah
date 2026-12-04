@@ -1,21 +1,21 @@
 # Hi, I'm Ihunanya Joyce 👋
 
-### Aspiring AI Engineer | Python Developer | Building Practical Software
+### Aspiring AI Engineer | Backend Developer | Python
 
-I'm Ihunanya Joyce, an aspiring AI Engineer focused on building a strong foundation in Python, mathematics, software engineering, and machine learning.
+I'm an aspiring AI Engineer and Backend Developer building the foundations to design, develop, and deploy useful software and AI-powered applications.
 
-I enjoy learning by doing: understanding a concept, implementing it, testing my work, documenting what I learn, and applying that knowledge to practical projects. I'm especially interested in how AI systems work and how useful software can be built to solve real-world problems.
+My learning focuses on Python, mathematics for AI, machine learning fundamentals, and backend engineering. I enjoy understanding how systems work, turning concepts into working code, testing what I build, and documenting the process. My goal is to grow into an engineer who can develop reliable backend systems and integrate intelligent AI capabilities into practical products.
 
 ---
 
 ## 👩🏽‍💻 About Me
 
-- 🧠 Working toward a career in **AI Engineering**.
-- 🐍 Developing my Python programming and software engineering skills.
-- 📐 Studying the mathematical foundations behind AI, including linear algebra.
-- 🛠️ Building practical projects and learning through implementation.
-- 📚 Following a structured, hands-on AI engineering curriculum.
-- 🌱 Continuously improving my skills through practice, feedback, and open-source learning.
+- 🤖 Working toward a career in **AI Engineering**, with an interest in machine learning and practical AI applications.
+- 🐍 Strengthening my Python skills through structured study and hands-on implementation.
+- 📐 Building the mathematical foundations for AI, including linear algebra.
+- ⚙️ Developing backend and software engineering skills, including application logic, APIs, data handling, and testing.
+- 🧪 Learning by building, debugging, testing, documenting, and improving projects.
+- 🌱 Interested in creating reliable technology that solves meaningful real-world problems.
 
 ---
 
@@ -33,7 +33,7 @@ I enjoy learning by doing: understanding a concept, implementing it, testing my 
   <img src="https://skillicons.dev/icons?i=flask,git,github,vscode,linux,supabase,postgres" alt="Flask, Git, GitHub, VS Code, Linux, Supabase and PostgreSQL" />
 </p>
 
-**Currently strengthening:** Python, data structures, linear algebra, machine learning fundamentals, testing, and building reliable applications.
+**Currently strengthening:** Python, data structures, linear algebra, machine learning fundamentals, backend development, testing, and building reliable applications.
 
 ---
 
