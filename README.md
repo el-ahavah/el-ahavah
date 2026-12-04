@@ -1,7 +1,7 @@
 # Hi, I'm Ihunanya Joyce 👋
 
 <p align="center">
-  <strong>Aspiring Backend Developer | AI Engineering Learner | Python</strong>
+  <strong>Aspiring Backend Developer | Python | Problem-Solving | Exploring AI Engineering | Building practical software and intelligent applications.</strong>
   <br />
   Building reliable backend software and developing the foundations to integrate practical AI capabilities into real-world applications.
   <br /><br />
