@@ -61,6 +61,20 @@ NumPy, pandas, scikit-learn, API development, and deployment of AI-powered appli
 
 ## 🚀 Featured Projects
 
+### 🌐 [Personal Portfolio Website](https://github.com/el-ahavah/ahavah-portfolio)
+**A responsive personal website showcasing my work, technical skills, experience, and growth as a Backend Developer.**
+
+The portfolio introduces my professional profile, highlights selected projects, provides background on my learning journey, and includes a downloadable CV.
+
+**My development focus:**
+- Structured the website with semantic HTML5.
+- Created the layout, visual styling, and responsive presentation with CSS3.
+- Used vanilla JavaScript for lightweight interactive features, including mobile navigation.
+
+**Technologies:** HTML5 · CSS3 · JavaScript
+
+[View repository](https://github.com/el-ahavah/ahavah-portfolio)
+
 ### 🌱 [AdaptTrail](https://github.com/el-ahavah/adapttrail)
 **A climate-adaptation platform for documenting, assessing, and sharing practical adaptation experiences.**
 
