@@ -1,9 +1,9 @@
 # Hi, I'm Ihunanya Joyce 👋
 
 <p align="center">
-  <strong>Aspiring Backend Developer | Python | Problem-Solving | Exploring AI Engineering | Building practical software and intelligent applications.</strong>
+  <strong>Backend Development | Python | Problem-Solving | Exploring AI Engineering</strong>
   <br />
-  Building reliable backend software and developing the foundations to integrate practical AI capabilities into real-world applications.
+  Building reliable backend applications with Python while developing the foundations to integrate AI into practical products.
   <br /><br />
   <a href="https://www.linkedin.com/in/ihunanya-joyce-ejekwolu/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
@@ -11,11 +11,14 @@
   <a href="https://github.com/el-ahavah">
     <img src="https://img.shields.io/badge/GitHub-el--ahavah-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
+  <a href="https://ahavah-portfolio.onrender.com">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A7B83?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio website" />
+  </a>
 </p>
 
-I'm an aspiring Backend Developer focused on building reliable server-side applications, working with data, and developing practical software. Alongside this primary focus, I'm building my AI engineering foundations and learning how intelligent capabilities can be integrated into useful products.
+I'm focused on **Backend Development**, building reliable server-side applications with Python, working with data, and developing practical software. Alongside this primary focus, I'm strengthening my AI engineering foundations and learning how intelligent capabilities can be integrated into useful products.
 
-My learning focuses first on backend engineering: Python, API development, databases, application logic, testing, and deployment. I am also studying mathematics for AI and machine learning fundamentals. I enjoy understanding how systems work, turning concepts into working code, testing what I build, and documenting the process. My goal is to build reliable backend systems and, over time, integrate intelligent AI capabilities into practical products.
+My current priorities are Python, API development, databases, application logic, testing, and deployment. I'm also studying the mathematics and machine learning fundamentals behind AI. I enjoy turning concepts into working code, testing what I build, and documenting what I learn. My long-term goal is to combine strong backend engineering with practical AI capabilities.
 
 ---
 
