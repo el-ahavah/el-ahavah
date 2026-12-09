@@ -5,7 +5,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/el-ahavah">
-    <img src="https://img.shields.io/badge/EL--AHAVAH-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="EL-AHAVAH GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
   <a href="https://ahavah-portfolio.onrender.com">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A7B83?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
