@@ -2,13 +2,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ihunanya-joyce-ejekwolu/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/el-ahavah">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
   <a href="https://ahavah-portfolio.onrender.com">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A7B83?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
+    <img src="https://img.shields.io/badge/Portfolio-0A7B83?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" />
   </a>
 </p>
 
