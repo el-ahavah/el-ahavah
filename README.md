@@ -150,7 +150,7 @@ I treat this roadmap as a learning plan, not a list of skills I already claim to
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=el-ahavah&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub profile statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=el-ahavah&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&number_format=long" alt="GitHub profile statistics" />
 </p>
 
 <p align="center">
