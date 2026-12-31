@@ -150,11 +150,11 @@ I treat this roadmap as a learning plan, not a list of skills I already claim to
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/2026%20GitHub%20Wrapped-828%20commits-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="828 GitHub commits in 2026" />
+  <img src="https://img.shields.io/badge/2026%20GitHub%20Wrapped-830%20commits-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="828 GitHub commits in 2026" />
 </p>
 
 <p align="center">
-  **828 commits in 2026** — a year of consistent practice, project development, problem-solving, and learning in public.
+  **830 commits in 2026** — a year of consistent practice, project development, problem-solving, and learning in public.
 </p>
 
 
